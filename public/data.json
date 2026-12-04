@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-04T08:30:43.973Z",
-  "totalUsd": 1882.8722123002053,
+  "generatedAt": "2026-12-04T17:51:16.069Z",
+  "totalUsd": 1826.0494260550417,
   "byChain": [
     {
       "chain": "base",
-      "valueUsd": 1882.8722123002053,
+      "valueUsd": 1826.0494260550417,
       "wallets": [
         {
           "wallet": "Brian",
-          "valueUsd": 1882.8722123002053,
+          "valueUsd": 1826.0494260550417,
           "native": 5e-18,
           "tokens": [
             {
               "symbol": "STONKEX",
               "address": "0x5ab000ff9b9ffe0349ce5ffa5fd86f217c3680f5",
               "amount": 1560999.6075031012,
-              "price": 0.0006249,
-              "valueUsd": 975.4686547286879
+              "price": 0.0006202,
+              "valueUsd": 968.1319565734234
             },
             {
               "symbol": "BASEJUICE",
               "address": "0xb200000000000000000000046390aed221043f01",
               "amount": 23791388.504759245,
-              "price": 0.00003814,
-              "valueUsd": 907.4035575715176
+              "price": 0.00003606,
+              "valueUsd": 857.9174694816182
             }
           ]
         }
