@@ -1,29 +1,49 @@
 {
-  "generatedAt": "2026-12-25T08:59:09.589Z",
-  "totalUsd": 2566.175176858986,
+  "generatedAt": "2026-12-25T16:25:40.031Z",
+  "totalUsd": 2826.6110810112687,
   "byChain": [
     {
       "chain": "base",
-      "valueUsd": 2566.175176858986,
+      "valueUsd": 2515.4220916355816,
       "wallets": [
         {
           "wallet": "Brian",
-          "valueUsd": 2566.175176858986,
+          "valueUsd": 2515.4220916355816,
           "native": 5e-18,
           "tokens": [
             {
               "symbol": "STONKEX",
               "address": "0x5ab000ff9b9ffe0349ce5ffa5fd86f217c3680f5",
               "amount": 1560999.6075031012,
-              "price": 0.00113,
-              "valueUsd": 1763.9295564785043
+              "price": 0.001092,
+              "valueUsd": 1704.6115713933866
             },
             {
               "symbol": "BASEJUICE",
               "address": "0xb200000000000000000000046390aed221043f01",
               "amount": 23791388.504759245,
-              "price": 0.00003372,
-              "valueUsd": 802.2456203804818
+              "price": 0.00003408,
+              "valueUsd": 810.810520242195
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chain": "robinhood",
+      "valueUsd": 311.18898937568696,
+      "wallets": [
+        {
+          "wallet": "myomoto",
+          "valueUsd": 311.18898937568696,
+          "native": 0.004784785496651218,
+          "tokens": [
+            {
+              "symbol": "Portable",
+              "address": "0x7d59bcc1de7354c517ecfe3efab8a3249c254745",
+              "amount": 3630.240370860829,
+              "price": 0.08572,
+              "valueUsd": 311.1842045901903
             }
           ]
         }
