@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T10:00:14.206Z",
-  "totalUsd": 868.6235943087601,
+  "generatedAt": "2026-12-27T16:55:22.510Z",
+  "totalUsd": 807.7176397365763,
   "byChain": [
     {
       "chain": "base",
-      "valueUsd": 868.6235943087601,
+      "valueUsd": 807.7176397365763,
       "wallets": [
         {
           "wallet": "Brian",
-          "valueUsd": 868.6235943087601,
+          "valueUsd": 807.7176397365763,
           "native": 5e-18,
           "tokens": [
             {
               "symbol": "BASEJUICE",
               "address": "0xb200000000000000000000046390aed221043f01",
               "amount": 23791388.504759245,
-              "price": 0.00003651,
-              "valueUsd": 868.6235943087601
+              "price": 0.00003395,
+              "valueUsd": 807.7176397365763
             }
           ]
         }
